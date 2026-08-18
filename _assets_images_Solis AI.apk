@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+    <defs>
+      <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#020205"/>
+        <stop offset="50%" stop-color="#040310"/>
+        <stop offset="100%" stop-color="#090518"/>
+      </linearGradient>
+      <linearGradient id="cyber" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#06b6d4"/>
+        <stop offset="100%" stop-color="#a855f7"/>
+      </linearGradient>
+    </defs>
+    
+    <!-- Background -->
+    <rect width="100%" height="100%" fill="url(#bg)"/>
+    
+    <!-- Tech Grid Lines -->
+    <g stroke="rgba(255, 255, 255, 0.015)" stroke-width="1">
+      <path d="M 0 100 L 1920 100 M 0 200 L 1920 200 M 0 300 L 1920 300 M 0 400 L 1920 400 M 0 500 L 1920 500 M 0 600 L 1920 600 M 0 700 L 1920 700 M 0 800 L 1920 800 M 0 900 L 1920 900 M 0 1000 L 1920 1000"/>
+      <path d="M 100 0 L 100 1080 M 200 0 L 200 1080 M 300 0 L 300 1080 M 400 0 L 400 1080 M 500 0 L 500 1080 M 600 0 L 600 1080 M 700 0 L 700 1080 M 800 0 L 800 1080 M 900 0 L 900 1080 M 1000 0 L 1000 1080 M 1100 0 L 1100 1080 M 1200 0 L 1200 1080 M 1300 0 L 1300 1080 M 1400 0 L 1400 1080 M 1500 0 L 1500 1080 M 1600 0 L 1600 1080 M 1700 0 L 1700 1080 M 1800 0 L 1800 1080"/>
+    </g>
+
+    <!-- Concentric Circles / Radar Overlay -->
+    <circle cx="960" cy="540" r="400" fill="none" stroke="rgba(6, 182, 212, 0.05)" stroke-width="1.5" stroke-dasharray="10 15"/>
+    <circle cx="960" cy="540" r="300" fill="none" stroke="rgba(168, 85, 247, 0.08)" stroke-width="2"/>
+    <circle cx="960" cy="540" r="200" fill="none" stroke="url(#cyber)" stroke-width="0.5" stroke-opacity="0.3"/>
+    <circle cx="960" cy="540" r="100" fill="none" stroke="#06b6d4" stroke-width="1" stroke-opacity="0.5" stroke-dasharray="4 4"/>
+
+    <!-- Tech Crosshairs & Framing Lines -->
+    <path d="M 860 540 L 1060 540 M 960 440 L 960 640" stroke="rgba(6, 182, 212, 0.2)" stroke-width="1"/>
+    <path d="M 120 120 L 220 120 M 120 120 L 120 220" fill="none" stroke="#06b6d4" stroke-width="3"/>
+    <path d="M 1800 120 L 1700 120 M 1800 120 L 1800 220" fill="none" stroke="#06b6d4" stroke-width="3"/>
+    <path d="M 120 960 L 220 960 M 120 960 L 120 860" fill="none" stroke="#a855f7" stroke-width="3"/>
+    <path d="M 1800 960 L 1700 960 M 1800 960 L 1800 860" fill="none" stroke="#a855f7" stroke-width="3"/>
+
+    <!-- Glowing Vector Art Shape in Center -->
+    <g transform="translate(960, 540) scale(1.5)">
+      <!-- Octagram / Polygon -->
+      <polygon points="0,-100 70,-70 100,0 70,70 0,100 -70,70 -100,0 -70,-70" fill="none" stroke="url(#cyber)" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="0,-80 56,-56 80,0 56,56 0,80 -56,56 -80,0 -56,-56" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" stroke-linejoin="round"/>
+      
+      <!-- Core Sphere -->
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#06b6d4" stroke-width="3"/>
+      <circle cx="0" cy="0" r="15" fill="#ffffff" opacity="0.95"/>
+      
+      <!-- Energy Rings -->
+      <path d="M -120 0 A 120 40 45 1 0 120 0" fill="none" stroke="#6366f1" stroke-width="2" stroke-dasharray="8 8"/>
+      <path d="M -120 0 A 120 40 -45 1 0 120 0" fill="none" stroke="#a855f7" stroke-width="2" stroke-dasharray="12 6"/>
+    </g>
+
+    <!-- Branding Text -->
+    <text x="960" y="220" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="12" text-anchor="middle">SOLIS AI</text>
+    <text x="960" y="270" font-family="'JetBrains Mono', monospace" font-size="14" font-weight="700" fill="#06b6d4" letter-spacing="6" text-anchor="middle">COGNITIVE COMPILER SYSTEM</text>
+    
+    <text x="960" y="810" font-family="'Space Grotesk', 'Inter', sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="4" text-anchor="middle">VERIFIED NEURAL SIGNATURE ACCESS CORE</text>
+    <text x="960" y="845" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.4)" letter-spacing="2" text-anchor="middle">SYS_AUTH_ID: SOLIS-714418-COMPILE-EXE</text>
+    <text x="960" y="870" font-family="'JetBrains Mono', monospace" font-size="11" fill="rgba(6,182,212,0.5)" letter-spacing="1" text-anchor="middle">COGNITIVE SYNTHESIS RELAY LEVEL 4 ENCRYPTED</text>
+
+    <!-- Bottom border subtle text -->
+    <rect x="120" y="1000" width="1680" height="1" fill="rgba(255,255,255,0.08)"/>
+    <text x="120" y="1030" font-family="'JetBrains Mono', monospace" font-size="10" fill="rgba(255,255,255,0.2)">© 2026 SOLIS AI LABS. ALL RECONSTRUCTION RIGHTS PROTECTED.</text>
+    <text x="1800" y="1030" font-family="'JetBrains Mono', monospace" font-size="10" fill="#06b6d4" text-anchor="end">SECURE COMPILE RELAY // LEVEL 5</text>
+  </svg>
